@@ -1,1 +1,1 @@
-Welcome to the The_Fuck wiki!
+Welcome to the The_Camp wiki!
